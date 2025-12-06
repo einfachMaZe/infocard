@@ -1,0 +1,73 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background-color: white;
+}
+
+.card {
+	border: 1px solid goldenrod;
+	border-radius: 16px;
+	background-color: rgb(250, 250, 250);
+	padding: 16px;
+	box-shadow: 0px 1px 1px rgba(3, 7, 18, 0.02), 0px 5px 4px rgba(3, 7, 18, 0.03), 0px 12px 9px rgba(3, 7, 18, 0.05),
+		0px 20px 15px rgba(3, 7, 18, 0.06), 0px 32px 24px rgba(3, 7, 18, 0.08);
+}
+
+.main-card {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 16px;
+	padding: 16px;
+}
+
+.picava {
+	height: 130px;
+	filter: drop-shadow(0 0 4px rgb(139, 139, 139));
+	transition: transform 0.2s ease;
+}
+
+.picava:hover {
+	transform: scale(1.15);
+}
+
+.mapmarker {
+	height: 20px;
+}
+
+.info {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 20px;
+}
+
+.social-info {
+	list-style: none;
+	display: flex;
+	gap: 12px; /* Abstand zwischen Icons */
+	padding: 0;
+	margin: 0;
+	justify-content: center;
+}
+
+.link-icon {
+	height: 24px;
+}
+
+footer {
+	margin-top: 45px;
+}
